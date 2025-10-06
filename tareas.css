@@ -1,0 +1,22 @@
+li:nth-child(odd) {
+  background-color: #eee; /* gris claro */
+}
+
+li:nth-child(even) {
+  background-color: #ccc; /* gris más oscuro */
+}
+
+li::before {
+  content: "==> ";
+}
+
+li:hover {
+  background-color: #ddd;
+  cursor: pointer;
+}
+
+li.hecha::after {
+  content: " \\/";
+  color: green;
+  font-weight: bold;
+}

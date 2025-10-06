@@ -1,0 +1,22 @@
+a:link {
+  color: green;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:visited {
+  color: rgb(228, 25, 143);
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:hover {
+  color: red;
+  text-decoration: underline;
+}
+
+a:active {
+  color: rgb(231, 104, 8);
+  background-color: transparent;
+  text-decoration: underline;
+}
